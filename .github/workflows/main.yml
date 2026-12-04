@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o OneNote-Book-v5.6.0-Android-Project.zip
+      - run: unzip -o OneNote-Book-v5.6.1-Android-Project.zip
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
@@ -22,6 +22,6 @@ jobs:
           gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: OneNote-Book-v5.6.0-APK
+          name: OneNote-Book-v5.6.1-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           
